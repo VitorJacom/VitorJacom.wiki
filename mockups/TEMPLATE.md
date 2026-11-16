@@ -19,7 +19,7 @@ Template canônico de especificação viva (**Living Spec**) em 3 camadas segund
 ## 🖼️ Visual Preview
 
 > [!NOTE]
-> Captura gráfica determinística gerada via navegador headless (`chromium --headless --no-sandbox --screenshot=doassets/mockups/<slug>.png --window-size=1280,1024 .mockup-preview.html`).
+> Captura gráfica determinística gerada via navegador headless (`chromium --headless --no-sandbox --screenshot=docs/assets/mockups/<slug>.png --window-size=1280,1024 .mockup-preview.html`).
 
 ![Mockup Preview](assets/mockups/github-profile-readme.png)
 
@@ -87,4 +87,4 @@ Wireframe estrutural delimitando zonas espaciais, grid de múltiplos de 8px, pro
 4. **Checklist do Visual Gate**:
    - [x] Contraste de valor monocromático $\ge 2:1$ ou delimitação explícita por borda de oclusão.
    - [x] Contraste tipográfico WCAG AA $\ge 4.5:1$ para texto normal e $\ge 3.0:1$ para texto grande.
-   - [x] Captura determinística persistida em `doassets/mockups/<slug>.png`.
+   - [x] Captura determinística persistida em `docs/assets/mockups/<slug>.png`.

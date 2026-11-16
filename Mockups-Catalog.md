@@ -27,7 +27,7 @@ Quando uma funcionalidade demandar alterações visuais ou novas interfaces, o s
 2. **Gerar o Protótipo e Captura Headless**:
    Crie o arquivo estático autocontido `.mockup-preview.html` e gere o screenshot determinístico headless via Chromium:
    ```bash
-   chromium --headless --no-sandbox --screenshot=doassets/mockups/<slug>.png --window-size=1280,1024 .mockup-preview.html
+   chromium --headless --no-sandbox --screenshot=docs/assets/mockups/<slug>.png --window-size=1280,1024 .mockup-preview.html
    ```
 
 3. **Registrar no Catálogo**:

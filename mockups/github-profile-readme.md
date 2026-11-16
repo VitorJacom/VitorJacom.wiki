@@ -181,6 +181,6 @@ Wireframe estrutural delimitando zonas espaciais, proporções relativas, alinha
 - [x] **Value Contrast >= 2:1**: Aprovado monocromaticamente com todas as superfícies delimitadas por bordas de oclusão `#30363d`.
 - [x] **WCAG AA >= 4.5:1**: Aprovado com índice mínimo de legibilidade de 12.4:1 nos textos secundários e 19.9:1 nos textos principais.
 - [x] **Nenhum Estilo Inline Vulnerável ao Sanitizer**: Todas as máscaras e formas geométricas são embutidas diretamente nos assets nativos (PNG/WebP/SVG).
-- [x] **Captura Determinística Headless**: Gerada via `/usr/bin/chromium --headless` e persistida em `doassets/mockups/github-profile-readme.png`.
+- [x] **Captura Determinística Headless**: Gerada via `/usr/bin/chromium --headless` e persistida em `docs/assets/mockups/github-profile-readme.png`.
 
 **Status de Aprovação**: `VISUAL_AUDIT: APPROVED`
